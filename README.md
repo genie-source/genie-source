@@ -1,7 +1,9 @@
-Hi there 👋 I'm Jinkyung Lee (genie)
+Hi there 👋 I'm Jinkyung Lee
+
 I'm a senior Computer Science student at Hankuk University of Foreign Studies.<br/>
-I'm currently focused on RAG and NLP, and I'm learning by building things.<br/>
-I write about what I build and learn on my [blog](https://genie.io.kr/). ☀️
+I build RAG systems and study how to make LLMs more reliable.<br/>
+My current research explores hallucination reduction in Korean healthcare LLMs and shortcut learning in language models.<br/>
+
 
 <br/>
 
@@ -34,6 +36,5 @@ I write about what I build and learn on my [blog](https://genie.io.kr/). ☀️
 
 ## 📬 Contact
 
-[![Blog](https://img.shields.io/badge/Blog-genie.io.kr-FFB300?style=flat-square&logo=hashnode&logoColor=white)](https://genie.io.kr)
 [![Email](https://img.shields.io/badge/Email-genie__lee@hufs.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:genie_lee@hufs.ac.kr)
 [![GitHub](https://img.shields.io/badge/GitHub-genie--source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/genie-source)
