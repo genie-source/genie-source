@@ -37,4 +37,3 @@ My current research explores hallucination reduction in Korean healthcare LLMs a
 ## 📬 Contact
 
 [![Email](https://img.shields.io/badge/Email-genie__lee@hufs.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:genie_lee@hufs.ac.kr)
-[![GitHub](https://img.shields.io/badge/GitHub-genie--source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/genie-source)
